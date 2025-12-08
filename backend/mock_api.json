@@ -1,0 +1,45 @@
+[
+  {
+    "id": "RX001",
+    "name": "Amlodipine Besylate",
+    "category": "Cardiovascular",
+    "phase": "Marketed",
+    "price_range": "Low",
+    "approvals": [
+      { "agency": "FDA", "date": "1992-08-03", "indication": "Hypertension" },
+      { "agency": "EMA", "date": "1993-01-15", "indication": "Chronic stable angina" }
+    ]
+  },
+  {
+    "id": "RX002",
+    "name": "Pembrolizumab",
+    "category": "Oncology",
+    "phase": "Marketed",
+    "price_range": "Very High",
+    "approvals": [
+      { "agency": "FDA", "date": "2014-09-04", "indication": "Melanoma" },
+      { "agency": "FDA", "date": "2017-05-23", "indication": "Microsatellite Instability-High (MSI-H) Cancer" }
+    ]
+  },
+  {
+    "id": "RX003",
+    "name": "Liraglutide",
+    "category": "Endocrinology",
+    "phase": "Marketed",
+    "price_range": "High",
+    "approvals": [
+      { "agency": "FDA", "date": "2010-01-25", "indication": "Type 2 Diabetes Mellitus" },
+      { "agency": "EMA", "date": "2009-07-03", "indication": "Type 2 Diabetes Mellitus" }
+    ]
+  },
+  {
+    "id": "RX004",
+    "name": "VX-880",
+    "category": "Cell Therapy",
+    "phase": "Phase 1/2",
+    "price_range": "N/A (Investigational)",
+    "approvals": [
+      { "agency": "FDA", "date": "2021-03-01", "indication": "Investigational New Drug (IND) for Type 1 Diabetes" }
+    ]
+  }
+]

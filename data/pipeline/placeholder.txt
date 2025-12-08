@@ -1,0 +1,11 @@
+# Clinical Pipeline and Trial Activity Data
+
+This directory contains data on drugs currently in clinical development and trial status.
+
+Expected data points include:
+- Drug ID (or investigational name)
+- Current Development Phase (e.g., Preclinical, Phase 1, Phase 3)
+- Target Indication
+- Sponsor/Developer
+- Trial Identifier (e.g., ClinicalTrials.gov ID)
+- Trial Status (e.g., Recruiting, Completed, Terminated)

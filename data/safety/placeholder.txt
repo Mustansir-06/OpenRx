@@ -1,0 +1,11 @@
+# Safety Alerts and Signals Data
+
+This directory is for data related to drug safety, adverse events, and regulatory safety signals.
+
+Expected data points include:
+- Drug ID
+- Source (e.g., FAERS, VigiBase, regulatory body alerts)
+- Date of Signal/Alert
+- Type of Adverse Event (e.g., Hepatotoxicity, Cardiovascular Risk)
+- Severity/Risk Level
+- Regulatory Action Taken (e.g., Label Change, Recall)

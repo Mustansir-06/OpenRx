@@ -1,0 +1,10 @@
+# Regulatory Approvals Data
+
+This directory is intended to hold structured data files (e.g., CSV, JSON, Parquet) containing information on regulatory approvals for medicines globally.
+
+Expected data points include:
+- Drug ID (linking to core index)
+- Regulatory Agency (e.g., FDA, EMA, PMDA)
+- Approval Date
+- Approved Indication(s)
+- Approval Status (e.g., Full, Accelerated, Conditional)

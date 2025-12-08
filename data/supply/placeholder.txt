@@ -1,0 +1,11 @@
+# Supply and Shortage Data
+
+This directory contains data tracking the supply chain status and reported shortages of medicines.
+
+Expected data points include:
+- Drug ID
+- Reporting Agency/Source (e.g., FDA Drug Shortages List, national health services)
+- Start Date of Shortage
+- Expected Resolution Date
+- Reason for Shortage (e.g., Manufacturing delay, raw material shortage)
+- Status (e.g., Active, Resolved)

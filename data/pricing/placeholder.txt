@@ -1,0 +1,11 @@
+# Pricing Visibility Data
+
+This directory is for data related to the cost and pricing of medicines across different markets and payers.
+
+Expected data points include:
+- Drug ID
+- Market/Country
+- Price Type (e.g., Wholesale Acquisition Cost, Average Sales Price, Retail Price)
+- Price Value
+- Date of Price Record
+- Source of Pricing Data
