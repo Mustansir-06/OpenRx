@@ -8,6 +8,19 @@ This is a minimal, proof-of-concept frontend application for OpenRx, built with 
 - A simple local web server (e.g., Python's `http.server`, Node's `serve`, or a browser extension).
 - The OpenRx backend must be running on `http://localhost:8000` (or the port you configure).
 
+## 🚀 Running Locally (Node Development Server)
+
+For typical development using Node.js tools:
+
+1.  Install the required dependencies:
+    ```bash
+    npm install
+    ```
+2.  Start the development server:
+    ```bash
+    npm start
+    ```
+
 ### Running the Frontend
 1.  Ensure the backend is running (see `backend/README.md`).
 2.  Navigate to the `frontend/` directory.
