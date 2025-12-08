@@ -1,235 +1,162 @@
-OpenRx Nexus
-
+# **OpenRx Nexus**
 The open intelligence layer for global medicines.
 
-OpenRx unifies global medicine data into a single structured system and delivers real time insights, signals and predictive forecasting.
-It is built in public and powered by contributors around the world.
+OpenRx unifies global medicine data into one structured system and delivers real time approvals, safety alerts, shortages, trial updates, pricing signals and forecast probabilities.
 
-OpenRx aims to become the open standard for medicine intelligence, similar in ambition to what Bloomberg is for finance or what Cortellis is for drug pipelines.
+Built in public. Community powered.
 
-Overview
+---
 
-Medicine intelligence is scattered across hundreds of sources.
-Regulators publish PDFs.
-Safety alerts come from separate portals.
-Trials update inconsistently.
-Shortages surface too late.
-Forecasting is incomplete and siloed.
+## ⭐ **Why OpenRx Exists**
 
-OpenRx solves this by introducing:
+Medicine intelligence today is scattered across:
 
-a unified global schema
+- regulator PDFs  
+- safety portals  
+- clinical trial registries  
+- pricing systems  
+- supply chain notices  
 
-ingestion pipelines for regulators, safety systems and trials
+This creates slow insights and blind spots.
 
-an open API
+**OpenRx solves this by bringing everything into one unified schema and one real time intelligence dashboard.**
 
-the Nexus intelligence dashboard
+---
 
-a community forecast engine
+## 🚀 **Core Features**
 
-This creates the first open, transparent and real time view of global medicines.
+### **Approvals Tracking**  
+Live regulatory updates from FDA, EMA, MHRA, PMDA and more.
 
-What OpenRx Provides
-Global Approvals
+### **Safety Alerts**  
+Recalls, warnings and adverse event signals.
 
-Live tracking of regulatory decisions across agencies such as FDA, EMA, MHRA, PMDA and more.
+### **Shortage Signals**  
+Supply stress indicators and early warning triggers.
 
-Safety Alerts
+### **Pipeline and Trials**  
+Phase updates, trial progression and clinical insights.
 
-Monitoring of recalls, warnings, safety notices and adverse event signals.
+### **Pricing Indicators**  
+Market specific pricing ranges and reimbursement visibility.
 
-Shortage Indicators
+### **Forecast Engine**  
+Community driven probability predictions for regulatory and clinical outcomes.
 
-Supply stress, shortage flags and early warning signals across markets.
+### **Sentiment Feed**  
+Combined expert and crowd signals.
 
-Pipeline and Clinical Trials
+---
 
-Trial status, phase progression and clinical insights.
+## 🧬 **The OpenRx Schema**
 
-Pricing Signals
+A unified structure describing every medicine.
 
-Market specific price ranges and reference pricing sources.
+| Layer | Description |
+|-------|-------------|
+| Approvals | Regulatory history and status |
+| Safety | Events, severity, sources |
+| Supply | Shortage status and risk levels |
+| Pricing | Price ranges across markets |
+| Pipeline | Phase, status, updates |
+| Trials | Trial registry structured data |
+| Forecast | Probability score and votes |
+| Sentiment | Aggregate signal |
 
-Forecast Engine
+---
 
-Community driven probability forecasts for approvals, trial outcomes and market movements.
+## 🖥️ **OpenRx Nexus Dashboard**
 
-Sentiment Metrics
+The dashboard includes:
 
-Aggregated expert views, contributor insights and data driven sentiment scoring.
+- approval timeline  
+- safety heatmap  
+- shortage risk tracker  
+- trial progression cards  
+- forecast probability wheel  
+- sentiment trend score  
+- real time signal feed  
 
-The OpenRx Schema
+Inspired by Bloomberg style terminals.
 
-OpenRx uses a canonical schema to represent every medicine in a structured, machine readable format.
+---
 
-The schema includes:
+## 🌍 **Community Driven**
 
-basic drug identifiers
+Anyone can contribute.
 
-approval history
+Ways to help:
 
-safety events
+- build ingestion pipelines  
+- improve schema  
+- create UI components  
+- validate datasets  
+- add trial connectors  
+- design analytics tools  
 
-shortage status
+Genesis contributors earn recognition and future rewards.
 
-pricing signals
+---
 
-clinical pipeline
+## 💠 **ORX Token Preview**
 
-trial metadata
+A planned utility token for:
 
-forecast probability
+- contributor rewards  
+- forecast participation  
+- governance  
+- advanced API access  
+- analytics upgrades  
 
-sentiment
+---
 
-This schema is designed to become a global open standard.
+## 🗺️ **Roadmap**
 
-OpenRx Nexus
+### **Phase 1**
+- Schema v1  
+- Mock API  
+- Docs  
 
-Nexus is the flagship interface for OpenRx.
+### **Phase 2**
+- Regulator ingestion  
+- Safety alert integration  
+- Shortage model  
 
-It brings together:
+### **Phase 3**
+- Nexus preview  
+- Pipeline connectors  
+- Signal feed  
 
-approval timeline
+### **Phase 4**
+- Forecast engine beta  
+- Accuracy scoring  
+- Prediction system  
 
-safety heatmap
+### **Phase 5**
+- Governance  
+- Token utility  
+- Enterprise API  
 
-shortage risk tracker
+---
 
-live signal feed
+## 🛠️ **How to Contribute**
 
-pipeline cards
+1. Join Discord  
+2. Review GitHub issues  
+3. Pick a Good First Issue  
+4. Fork the repo  
+5. Submit a pull request  
+6. Join contributor calls  
 
-forecast wheel
+---
 
-sentiment dashboard
+## 🔗 **Links**
 
-global trend analysis
+Discord: https://discord.gg/4kbN6XWa    
+Docs: coming soon  
+Whitepaper: coming soon  
 
-Nexus is inspired by data terminals like Bloomberg that compress intelligence into clear, compact and actionable panels.
+---
 
-Open Source and Community Driven
-
-Anyone can contribute to OpenRx.
-
-Contributors can work on:
-
-ingestion pipelines
-
-schema improvements
-
-Nexus UI
-
-alert systems
-
-trial connectors
-
-data validation
-
-analytics
-
-Early contributors become part of the Genesis Cohort and receive recognition and future reward eligibility.
-
-Token Utility Preview (optional future layer)
-
-The ORX token is a planned extension that will power:
-
-contributor rewards
-
-forecast participation
-
-governance
-
-advanced API access
-
-analytics upgrades
-
-This will be developed openly with the community.
-
-Roadmap
-Phase 1
-
-Schema v1
-Mock API
-Repository and documentation
-
-Phase 2
-
-Regulatory ingestion connectors
-Safety alert integration
-Shortage signal model
-
-Phase 3
-
-Nexus interface preview
-Pipeline and trial connections
-Signal feed system
-
-Phase 4
-
-Forecast engine beta
-Community prediction system
-Accuracy scoring
-
-Phase 5
-
-Token utility
-Governance
-Enterprise API
-
-How to Contribute
-
-Join the Discord community
-
-Browse GitHub issues
-
-Look for Good First Issue
-
-Fork the repository
-
-Submit a pull request
-
-Join weekly contributor sync
-
-Everyone is welcome.
-
-Who This Is For
-
-Pharma and biotech teams
-
-Researchers
-
-Analysts
-
-Regulators
-
-Healthcare investors
-
-Developers
-
-Public health agencies
-
-Students and academics
-
-OpenRx is meant to be a shared global resource.
-
-Community Links
-
-Discord: add link
-GitHub: add link
-Documentation: coming soon
-Whitepaper: coming soon
-
-License
-
-MIT License.
-Open, permissive and community friendly.
-
-Closing Message
-
-OpenRx is built by the world, for the world.
-The goal is simple.
-Create the global open standard for medicine intelligence.
-
-Join the mission.
+## 📄 License  
+MIT  
