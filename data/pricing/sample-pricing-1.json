@@ -1,0 +1,8 @@
+{
+  "drug_name": "Amiodarone",
+  "unit_of_sale": "100mg tablet (bottle of 30)",
+  "wholesale_cost": 45.00,
+  "list_price": 99.99,
+  "manufacturer_rebate_rate": 0.15,
+  "notes": "Pricing reflects competitive landscape for generics."
+}

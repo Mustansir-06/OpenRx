@@ -1,0 +1,8 @@
+{
+  "drug_name": "Amiodarone",
+  "report_id": "SA-2023-001",
+  "severity": "Moderate",
+  "adverse_event": "Thyroid Dysfunction",
+  "date_reported": "2024-01-20",
+  "actions_taken": "Issued updated black box warning."
+}

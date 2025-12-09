@@ -1,0 +1,8 @@
+{
+  "drug_name": "Zocor",
+  "report_id": "SA-2024-003",
+  "severity": "Severe",
+  "adverse_event": "Rhabdomyolysis",
+  "date_reported": "2024-04-10",
+  "actions_taken": "Restricted dosage for patients with renal impairment."
+}
